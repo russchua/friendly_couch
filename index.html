@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A couch co-op poker roguelike concept where two players pilot asymmetric decks and combine hands for team multipliers."
+    />
+    <title>Couch Co-op Deckbuilder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary">
+      <a class="brand" href="#top">Couch Co-op Deckbuilder</a>
+      <nav>
+        <a href="#loop">Loop</a>
+        <a href="#cast">Cast</a>
+        <a href="#combo">Combo</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-band">
+        <div class="hero-copy">
+          <p class="eyebrow">Working concept</p>
+          <h1><span>Couch Co&#8209;op</span><span>Deckbuilder</span></h1>
+          <p class="lede">
+            A poker roguelike where two players pilot asymmetric characters,
+            build separate hands, then fuse them into one shared score.
+          </p>
+          <div class="hero-actions" aria-label="Game modes">
+            <span>Single-player compatible</span>
+            <span>2-player mode first</span>
+          </div>
+        </div>
+
+        <div class="tableau" aria-label="Two poker hands combining into one payout">
+          <div class="hand hand-red" aria-label="Straight flush">
+            <span class="card red">A</span>
+            <span class="card black">K</span>
+            <span class="card red">Q</span>
+            <span class="card black">J</span>
+            <span class="card red">10</span>
+          </div>
+          <div class="payout">
+            <strong>Two hands. One payout.</strong>
+            <span>The fun is in arguing over the team combo.</span>
+          </div>
+          <div class="hand hand-blue" aria-label="Three aces">
+            <span class="card blue">A</span>
+            <span class="card blue">A</span>
+            <span class="card blue">A</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="loop" class="section-band loop-section">
+        <div class="section-heading">
+          <p class="eyebrow">Core round structure</p>
+          <h2>2-player blind loop</h2>
+          <p>
+            The blind asks one repeated question: chase a personal best hand,
+            or hold out for the team multiplier?
+          </p>
+        </div>
+
+        <ol class="loop-grid">
+          <li>
+            <strong>Pick pilots</strong>
+            <p>
+              Each player chooses a character with a unique deck, scoring bias,
+              and active or passive ability.
+            </p>
+          </li>
+          <li>
+            <strong>Choose blind</strong>
+            <p>
+              Small blinds and bosses can be skipped for risk-reward pacing,
+              echoing familiar ante tension.
+            </p>
+          </li>
+          <li>
+            <strong>Dig through decks</strong>
+            <p>
+              Players discard freely until they commit, but each character deck
+              is finite for the blind.
+            </p>
+          </li>
+          <li>
+            <strong>Reveal hands</strong>
+            <p>
+              Each player plays their best local hand, then the table checks
+              for cross-player synergies.
+            </p>
+          </li>
+          <li>
+            <strong>Shop together</strong>
+            <p>
+              Upgrade cards, bend rules, and buy team tech that changes future
+              pairings.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="cast" class="section-band cast-section">
+        <div class="section-heading">
+          <p class="eyebrow">Cast design</p>
+          <h2>Characters create asymmetric pressure</h2>
+        </div>
+
+        <div class="character-list">
+          <article>
+            <span class="stripe red-stripe"></span>
+            <h3>Flush specialist</h3>
+            <p>
+              Flushes and straight flushes scale hard. Other hands start
+              underpowered.
+            </p>
+            <strong>Wants suits, sequencing, and high-card density.</strong>
+          </article>
+          <article>
+            <span class="stripe blue-stripe"></span>
+            <h3>Triplet engine</h3>
+            <p>Three-of-a-kind is heavily buffed. Most other patterns are weak.</p>
+            <strong>Wants duplicate ranks and ways to rescue pairs.</strong>
+          </article>
+          <article>
+            <span class="stripe green-stripe"></span>
+            <h3>Discard closer</h3>
+            <p>Balanced scores. Final hand gains power for each card discarded.</p>
+            <strong>Wants to sculpt patiently and spend the whole deck.</strong>
+          </article>
+          <article>
+            <span class="stripe gold-stripe"></span>
+            <h3>Conservationist</h3>
+            <p>
+              Balanced scores. Final hand gains power for each unused discard
+              or hand.
+            </p>
+            <strong>Wants early confidence and efficient commits.</strong>
+          </article>
+        </div>
+      </section>
+
+      <section id="combo" class="section-band combo-section">
+        <div class="section-heading">
+          <p class="eyebrow">From the sketch</p>
+          <h2>Example: the team combo moment</h2>
+        </div>
+
+        <div class="combo-layout">
+          <figure class="sketch-frame">
+            <img src="assets/original-sketch.png" alt="Original sketch of the two-player co-op hand scoring idea" />
+            <figcaption>Original scoring sketch</figcaption>
+          </figure>
+
+          <div class="combo-board">
+            <div class="player-row">
+              <div>
+                <h3>Player 1</h3>
+                <p>Straight flush</p>
+                <div class="hand compact-hand">
+                  <span class="card red">A</span>
+                  <span class="card black">K</span>
+                  <span class="card red">Q</span>
+                  <span class="card black">J</span>
+                  <span class="card red">10</span>
+                </div>
+              </div>
+              <span class="plus">+</span>
+              <div>
+                <h3>Player 2</h3>
+                <p>Three aces</p>
+                <div class="hand compact-hand">
+                  <span class="card blue">A</span>
+                  <span class="card blue">A</span>
+                  <span class="card blue">A</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="formula">P1 hand score + P2 hand score x Team Combo</div>
+            <p class="synergy">Cross synergy: four of a kind via shared Aces</p>
+            <p class="hook">
+              This is the co-op hook: one player's best hand can unlock a
+              multiplier only because the partner brought the missing rank.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
